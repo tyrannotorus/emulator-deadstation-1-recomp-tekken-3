@@ -1,7 +1,7 @@
 # Tekken 3 recomp module
 
-Tekken 3 (Namco, 1998), statically recompiled for the TrimUI Brick. Deadstation 1.0.0 or newer hosts it when the game's Core is set to
-it: Deadstation's menu, Options and Recomp Store stay Deadstation's, and this module is the game.
+Tekken 3 (Namco, 1998), statically recompiled for the TrimUI Brick and the Anbernic H700 handhelds (NextUI's tg5040 and h700).
+Deadstation 1.1.0 or newer hosts it when the game's Core is set to it: Deadstation's menu, Options and Recomp Store stay Deadstation's, and this module is the game.
 
 ## Supported Formats
 
@@ -13,7 +13,8 @@ The SHA-1 is the CHD header's, shown by `chdman info` as **SHA1**. Other images 
 
 ## Features
 
-- **Resolution:** the game drawn at its own resolution, or at twice it on the Brick's 1024x768 screen (Options).
+- **Resolution:** always the screen's own: the Brick's 1024x768, an H700's (the RG40XXH's 640x480), from VRAM at twice the
+  PlayStation's.
 - **Shadows:** the fighters' bodies cast their shadows on the floor along the stage's sun, each spot of floor
   darkened once by the sun's share of its light, in place of the game's flat black ones. Always on.
 - **Lighting:** the fighters shade themselves and each other from the sun pixel by pixel.

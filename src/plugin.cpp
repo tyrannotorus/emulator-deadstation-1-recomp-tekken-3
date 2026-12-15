@@ -3653,19 +3653,11 @@ extern "C" void deadstation_module_start(void)
 	setenv("DEADSTATION_TEKKEN3_SCENE", "1", 0);
 }
 
-// The settings, as the plugin and the presenter read them. Resolution 2: the game's frames at the panel's own size, VRAM at twice the
-// PlayStation's. Spark Lighting, Fight GUI and Unlock Everything are applied as they change too (deadstation_live_settings).
+// The settings, as the plugin and the presenter read them (the resolution is the SDK's: the screen's own, VRAM at twice the
+// PlayStation's). Spark Lighting, Fight GUI and Unlock Everything are applied as they change too (deadstation_live_settings).
 extern "C" void deadstation_module_setting(const char *key, const char *value)
 {
-	if (std::strcmp(key, "scale") == 0)
-	{
-		if (std::strcmp(value, "1") != 0)
-		{
-			setenv("DEADSTATION_RESOLUTION", "1024", 0);
-			setenv("PSX_INTERNAL_RESOLUTION", "480", 0);
-		}
-	}
-	else if (std::strcmp(key, "unlock") == 0)
+	if (std::strcmp(key, "unlock") == 0)
 	{
 		if (std::strcmp(value, "on") == 0)
 			setenv("DEADSTATION_TEKKEN3_UNLOCK", "1", 0);
