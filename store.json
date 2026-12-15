@@ -8,7 +8,7 @@
     }
   ],
   "features": [
-    "Drawn at the screen's own resolution",
+    "The largest 4:3 picture the screen holds",
     "Fighter shadows",
     "Per-pixel lighting",
     "Spark Lighting",
@@ -18,8 +18,8 @@
     "Remappable controls"
   ],
   "changelog": [
-    "The Anbernic H700 handhelds (the RG40XXH)",
-    "Always drawn at the screen's own resolution: the Resolution setting removed"
+    "The Anbernic H700 handhelds (the RG40XXH, the RG SP)",
+    "Always the largest 4:3 picture the screen holds: the Resolution setting removed"
   ],
   "repo": "https://github.com/tyrannotorus/emulator-deadstation-1-recomp-tekken-3"
 }

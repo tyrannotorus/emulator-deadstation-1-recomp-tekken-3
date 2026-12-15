@@ -13,8 +13,8 @@ The SHA-1 is the CHD header's, shown by `chdman info` as **SHA1**. Other images 
 
 ## Features
 
-- **Resolution:** always the screen's own: the Brick's 1024x768, an H700's (the RG40XXH's 640x480), from VRAM at twice the
-  PlayStation's.
+- **Resolution:** always the largest 4:3 picture the screen holds: all of the Brick's 1024x768 and the RG40XXH's 640x480,
+  640x480 in the middle of the RG SP's 720x480; from VRAM at twice the PlayStation's.
 - **Shadows:** the fighters' bodies cast their shadows on the floor along the stage's sun, each spot of floor
   darkened once by the sun's share of its light, in place of the game's flat black ones. Always on.
 - **Lighting:** the fighters shade themselves and each other from the sun pixel by pixel.
